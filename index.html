@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Typing App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Live Typing</h1>
+            <p class="subtitle">A professional typing experience with real-time feedback</p>
+        </div>
+        <button class="theme-toggle" id="theme-toggle">
+            <i class="fas fa-moon"></i>
+        </button>
+    </header>
+
+    <main class="container">
+        <section class="input-area">
+            <label for="text-input" class="input-label">Type Here</label>
+            <div class="input-wrapper">
+                <div class="line-numbers" id="input-line-numbers">1</div>
+                <textarea 
+                    id="text-input" 
+                    placeholder="Start typing to see the magic happen..."
+                    autofocus
+                ></textarea>
+            </div>
+        </section>
+
+        <section class="display-area">
+            <span class="display-label">Live Display</span>
+            <div class="display-wrapper">
+                <div class="display-line-numbers" id="display-line-numbers">1</div>
+                <div id="live-display">
+                    <span class="cursor"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-controls">
+            <div class="stats">
+                <div class="stat-item">
+                    <span id="wpm-value" class="stat-value">0</span>
+                    <span class="stat-label">WPM</span>
+                </div>
+                <div class="stat-item">
+                    <span id="char-count" class="stat-value">0</span>
+                    <span class="stat-label">Characters</span>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <button class="action-btn copy" id="copy-btn">
+                    <i class="fas fa-copy"></i> Copy Text
+                </button>
+                <button class="action-btn download" id="download-btn">
+                    <i class="fas fa-file-pdf"></i> Download PDF
+                </button>
+                <button class="action-btn reset" id="reset-btn">
+                    <i class="fas fa-redo"></i> Reset
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Live Typing &copy; 2025</p>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js">
+      
+    </script>
+</body>
+</html>
